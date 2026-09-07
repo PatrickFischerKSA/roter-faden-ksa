@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
+import Image from 'next/image';
 import { stations, type Station } from '../src/data/stations';
 import { media } from '../src/data/media';
 import { finalChecks, meetingChecks } from '../src/data/checklists';
@@ -94,7 +95,7 @@ export default function Home() {
 
   return <main>
     <nav className="topbar" aria-label="Hauptnavigation">
-      <a className="brand" href="#start"><span className="brand-mark"/><span>ROTER FADEN</span></a>
+      <a className="brand" href="#start" aria-label="Kantonsschule Ausserschwyz – Startseite"><Image src={`${assetBase}/ksa-logo.png`} alt="KSA – Kantonsschule Ausserschwyz, Gymnasium und Fachmittelschule" width={304} height={82} priority unoptimized/></a>
       <div className="progress-pill"><i style={{width:`${((active+1)/15)*100}%`}}/><span>{String(active+1).padStart(2,'0')} / 15</span></div>
       <div className="nav-actions"><button className="icon-button" onClick={()=>setUtility('search')} aria-label="Suchen">⌕</button><button className="icon-button" onClick={()=>setMenu(true)} aria-label="Stationen">☰</button><button className="lost-button" onClick={()=>setLost(true)} aria-label="Ich habe den Faden verloren" title="Faden verloren?">⌘</button></div>
     </nav>
