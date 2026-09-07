@@ -26,7 +26,9 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
+      # Resolve optional Linux-native packages on the runner. The lockfile was
+      # generated on macOS and npm otherwise omits two transitive binaries.
+      - run: npm install --no-audit --no-fund
       - run: npm run build:pages
         env:
           NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
