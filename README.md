@@ -2,11 +2,11 @@
 
 Eine bildstarke, interaktive Reise durch alle 15 Stationen der Maturaarbeit und der Selbständigen Arbeit an der FMS. Die Anwendung benötigt weder Login noch Backend. Eingaben bleiben im Browser und lassen sich als JSON-Datei exportieren.
 
-## Präsentation
+## Film
 
-Der zwölfteilige Showentwurf verbindet kurze Filmschleifen, grosse Pointen und Sprechernotizen für den Live-Auftritt:
+Der knapp dreiminütige Rohschnitt verbindet die Stimmen aus den drei Ausgangsvideos mit kurzen, pointierten Texteinwürfen:
 
-[PowerPoint herunterladen](materialien/Roter_Faden_Showentwurf.pptx)
+[Film ansehen oder herunterladen](materialien/Roter_Faden_Film_Rohschnitt.mp4)
 
 ## Lokal starten
 
